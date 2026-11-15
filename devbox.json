@@ -1,7 +1,7 @@
 {
   "packages": [
-    "tailwindcss_4@4.1.18",
-    "concurrently"
+    "tailwindcss_4@latest",
+    "concurrently@latest"
   ],
   "shell": {
     "init_hook": [],
