@@ -30,13 +30,13 @@
     {
       "description": "DHI — registre privé, pas d'auth Renovate",
       "matchDatasources": ["docker"],
-      "matchPackagePrefixes": ["dhi.io/"],
+      "matchPackageNames": ["dhi.io/**"],
       "enabled": false
     },
     {
       "description": "Images propres — version gérée par la CI",
       "matchDatasources": ["docker"],
-      "matchPackagePrefixes": ["ghcr.io/naqa92"],
+      "matchPackageNames": ["ghcr.io/naqa92/**"],
       "enabled": false
     }
   ]
